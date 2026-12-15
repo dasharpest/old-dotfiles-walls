@@ -5,7 +5,7 @@ cd ~
 
 ########## ---------- Downloading & Copying Wallpapers ---------- ##########
 
-repo_url="https://github.com/dasharpest/dotfiles-walls"
+repo_url="https://github.com/dasharpest/old-dotfiles-walls"
 repo_dir="$HOME/ds-dotfiles-walls"
 
 # Checks if the repository directory already exists and, if so, deletes it.
